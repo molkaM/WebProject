@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Molka Masmoudi</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== SIDEBAR ===== -->
+    <div id="sidebar" class="sidebar">
+
+        <div class="text-center">
+            <img src="images/molka-removebg-preview.png" class="profile-img" alt="photo">
+            <h3 class="mt-2">Molka Masmoudi</h3>
+            <p class="sidebar-role">Développeuse Full Stack</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="sidebar-socials mt-3 text-center">
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <!-- Menu -->
+        <ul class="nav flex-column mt-4">
+
+            <li><a href="index.html" class="nav-link ">
+                    <i class="fas fa-home"></i> Accueil
+                </a></li>
+
+            <li><a href="parcours.html" class="nav-link">
+                    <i class="fas fa-graduation-cap"></i> Parcours Académique
+                </a></li>
+
+            <li><a href="competences.html" class="nav-link">
+                    <i class="fas fa-code"></i> Compétences
+                </a></li>
+
+            <li><a href="experiences.html" class="nav-link">
+                    <i class="fas fa-briefcase"></i> Stages & Expériences
+                </a></li>
+
+            <li><a href="manifestations.html" class="nav-link">
+                    <i class="fas fa-calendar-alt"></i> Manifestations
+                </a></li>
+
+            <li><a href="matieres.html" class="nav-link">
+                    <i class="fas fa-book"></i> Matières & Projets
+                </a></li>
+
+            <li><a href="passions.html" class="nav-link">
+                    <i class="fas fa-heart"></i> Passions
+                </a></li>
+
+            <li><a href="quizz.html" class="nav-link">
+                    <i class="fas fa-question-circle"></i> Quizz
+                </a></li>
+
+            <li><a href="contact.html" class="nav-link active">
+                    <i class="fas fa-envelope"></i> Contact
+                </a></li>
+
+            <li><a href="temoignage.html" class="nav-link">
+                    <i class="fas fa-comment"></i> Témoignage IIT
+                </a></li>
+        </ul>
+
+    </div>
+
+    <button id="toggleBtn" class="toggle-btn"><i class="fas fa-bars"></i></button>
+
+    <!-- ===== CONTENT ===== -->
+    <div class="content">
+
+        <h1 class="title">Contactez-moi</h1>
+        <p class="subtitle">Envoyez-moi un message et je vous répondrai rapidement.</p>
+
+        <div class="contact-grid">
+
+            <!-- LEFT BLUE CARD -->
+            <div class="contact-info-card">
+
+                <h2>Contact Info</h2>
+                <p>Je suis disponible pour toute collaboration ou échange professionnel.</p>
+
+                <div class="contact-item">
+                    <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h3>Adresse</h3>
+                        <p>Sfax, Tunisie</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h3>Téléphone</h3>
+                        <p>20096396</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>molkamsmd@gmail.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT WHITE CARD -->
+            <div class="contact-form-card">
+
+                <h2>Envoyer un message</h2>
+                <p>N’hésitez pas à me contacter via ce formulaire.</p>
+
+                <form action="#" method="post">
+
+                    <div class="input-row">
+                        <input type="text" placeholder="Nom" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+
+                    <input type="text" placeholder="Sujet" required>
+
+                    <textarea placeholder="Votre message..." required></textarea>
+
+                    <button type="submit" class="send-btn">Envoyer</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
